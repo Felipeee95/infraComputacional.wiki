@@ -1,0 +1,4 @@
+Welcome to the infraComputacional wiki!
+
+![Captura de pantalla de 2022-05-24 18-48-34](https://user-images.githubusercontent.com/101083474/170151801-e7d3689d-7dcf-4532-a19c-26204a2e0571.png)
+
